@@ -149,7 +149,7 @@ q
 sec na employee
 sec wpa-wpa2 psk pass-phrase Huawei@123 aes
 y
-sec na employee
+sec na guest
 sec wpa-wpa2 psk pass-phrase Huawei@123 aes
 y
 
@@ -188,7 +188,7 @@ q
 acl 2000
 undo ru 5
 这里先在记事本批量复制五个然后再五个一组复制三个，然后开始替换
-ru p sou 10.1.11.0 0.0.0.255
+ru p ip sou 10.1.11.0 0.0.0.255
 ru p sou 10.1.12.0 0.0.0.255
 ru p sou 10.1.13.0 0.0.0.255
 ru p sou 10.1.14.0 0.0.0.255
