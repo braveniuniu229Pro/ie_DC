@@ -266,6 +266,9 @@ ru p sou 10.1.105.0 0.0.0.255
 ru p sou 172.22.8.72 0.0.0.0
 q
 
+复制e1的ospf配置然后进行配置
+ospf 1 rou 10.1.0.2
+
 
 这里还需要一个匹配到服务器10.1.60.101 0的规则
 acl 3001
@@ -295,7 +298,7 @@ t p web
 c web b web
 q
 int vl 202
-traffic-policy web inbound
+t web i
 q
 ## 5. core配置
 1. 首先创建vlan batch 对二层链路放行的内容进行配置，开启dhcp
