@@ -69,7 +69,8 @@ q
 
 return
 sys
-通过dis his查看然后复制出来修改再刷Guest的,包含virif2 10.1.200.254 vs Employee
+通过dis his查看然后复制出来修改再刷Guest的,包含virif2 10.1.200.254 
+sw vs Employee
 sys
 
 int Vi 2
@@ -188,7 +189,7 @@ q
 acl 2000
 undo ru 5
 这里先在记事本批量复制五个然后再五个一组复制三个，然后开始替换
-ru p ip sou 10.1.11.0 0.0.0.255
+ru p sou 10.1.11.0 0.0.0.255
 ru p sou 10.1.12.0 0.0.0.255
 ru p sou 10.1.13.0 0.0.0.255
 ru p sou 10.1.14.0 0.0.0.255
